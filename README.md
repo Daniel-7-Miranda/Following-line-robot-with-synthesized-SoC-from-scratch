@@ -7,15 +7,15 @@ The heart of the project, the SoC, was made with:
 1. Micro SD card to serve as the flash memory; 
 2. Instruction RAM memory; 
 3.Bootloader circuit to operate in two distinct setup modes:
- 3.1.Sequencially sending of the code to the SD card from a computer using a TTL usb serial converter.
- 3.2.Sequentially sending of the instructions contained on the flash memory to the instruction RAM memory.
+ 3.1. Sequencially sending of the code to the SD card from a computer using a TTL usb serial converter.
+ 3.2. Sequentially sending of the instructions contained on the flash memory to the instruction RAM memory.
 
-4.16 bit CPU;
+4. 16 bit CPU;
 
-5.Data Ram;
+5. Data Ram;
 
 6. Peripherals:
-  I2C
-  SPI
-  UART
-  I/O
+  - I2C
+  - SPI
+  - UART
+  - I/O
