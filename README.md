@@ -1,7 +1,6 @@
 # Following-line-robot-with-synthesized-SoC-from-scratch
-For this project, were developed every layer of a robotic system. The layers included a 16 bit proprietary ISA single cycle CPU, the resulting SoC, with instruction and data memories, an assembler, a compiler; a HAL implementation and a program to make the SoC controlling a functioning following line robot.
+For this project, were developed every layer of a robotic system. The layers included a 16 bit proprietary ISA single cycle CPU, the resulting SoC, with instruction and data memories, an assembler, a compiler, a HAL implementation and a program to make the SoC controlling a functioning following line robot.
 
-On this project, it was developed a SoC and a consequent following line robot. 
 The heart of the project, the SoC, was made with:
 
 1. Micro SD card to serve as the flash memory; 
